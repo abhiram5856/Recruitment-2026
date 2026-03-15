@@ -1,0 +1,24 @@
+Submission by M SAI ABHIRAM
+
+Problem Chosen : One Page Contribution Guide
+
+Solution:
+
+I created a beginner friendly contribution guide that explains how someone who has never used GitHub before can start contributing to C3 projects.
+
+The guide walks a new contributor through the entire process step by step starting from finding an issue in the repository to submitting a pull request and getting the contribution merged.
+
+The documentation focuses on clarity and simplicity so that first time contributors can easily understand the workflow. It explains how to pick a task claim an issue fork the repository work on the project commit changes and submit a pull request.
+
+The guide is structured with a clear contribution flow step by step instructions a contributor checklist common mistakes to avoid and tips for first time contributors.
+
+To make the documentation easier to read and navigate I structured the full guide in Notion with sections checklists and simple workflow explanations.
+
+WORKING LINK:
+
+https://www.notion.so/C3-One-page-contribution-guide-3246d9543e4280e198d1f23bb9553a99?source=copy_link
+
+What I would improve with more time:
+
+With more time I would expand the guide by adding workflow diagrams screenshots for each step and pull request templates so that first time contributors can follow the process even more easily.
+
